@@ -64,7 +64,6 @@ void updateLCD(String line1, String line2) {
 
 
 bool hallDetected() {
-  // Ako Hall radi obrnuto, promijeni LOW u HIGH
   return digitalRead(hallPin) == LOW;
 }
 
