@@ -4,8 +4,8 @@
 #include <LiquidCrystal_I2C.h>
 #include <Stepper.h>
 
-const char* ssid = "TVOJ_WIFI";
-const char* password = "TVOJA_LOZINKA";
+const char* ssid = "iPhone od: Ivona";
+const char* password = "Ivona123";
 
 const int IN1 = 18;
 const int IN2 = 19;
